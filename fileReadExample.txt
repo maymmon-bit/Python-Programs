@@ -1,0 +1,3 @@
+Line 1: Hello!
+Line 2: Welcome to Python Programming.
+Line 3: This is a file reading example.

@@ -1,0 +1,5 @@
+YH62KLV - Valid
+EY09VPB - Valid
+CK53PRJ - Valid
+AB123CD - Invalid
+AA12BBB - Valid
